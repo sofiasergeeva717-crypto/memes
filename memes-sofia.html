@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decoding Memes — глоссарий интернет-мемов | Сергеева София 10А</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'Montserrat', 'Roboto', system-ui, -apple-system, sans-serif;
+            background: #F9F6F0;
+            color: #2C2C2C;
+            line-height: 1.5;
+        }
+        .presentation {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .slide {
+            background: #FFFFFF;
+            border-radius: 32px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+            margin-bottom: 40px;
+            padding: 40px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid #E8E0D5;
+        }
+        .slide:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+        }
+        .meme-title {
+            font-size: 36px;
+            font-weight: 700;
+            color: #2B4F5C;
+            margin-bottom: 24px;
+            border-left: 5px solid #C65D47;
+            padding-left: 20px;
+        }
+        .meme-grid {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        .meme-image {
+            flex: 1;
+            min-width: 250px;
+            background: #F5F0E6;
+            border-radius: 20px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #E8E0D5;
+        }
+        .meme-image img {
+            max-width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .meme-details {
+            flex: 1.5;
+            background: #FDFBF8;
+            border-radius: 20px;
+            padding: 20px;
+            border: 1px solid #E8E0D5;
+        }
+        .detail-block {
+            margin-bottom: 20px;
+        }
+        .detail-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #C65D47;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .detail-text {
+            font-size: 15px;
+            color: #3A3A3A;
+            line-height: 1.5;
+        }
+        .detail-text ul {
+            margin-left: 20px;
+            margin-top: 5px;
+        }
+        .detail-text li {
+            margin-bottom: 6px;
+        }
+        .meme-text-quote {
+            background: #F5F0E6;
+            padding: 12px 16px;
+            border-radius: 12px;
+            font-style: italic;
+            color: #C65D47;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+        .examples-block {
+            background: #F5F0E6;
+            border-radius: 16px;
+            padding: 16px 20px;
+            margin-top: 10px;
+            border-left: 4px solid #C65D47;
+        }
+        .examples-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #2B4F5C;
+        }
+        .title-slide {
+            text-align: center;
+            background: linear-gradient(135deg, #FFFFFF 0%, #F5F0E6 100%);
+        }
+        .title-slide h1 {
+            font-size: 52px;
+            color: #2B4F5C;
+            margin-bottom: 16px;
+        }
+        .title-slide p {
+            font-size: 20px;
+            color: #6B6B6B;
+            margin-bottom: 40px;
+        }
+        .author {
+            margin-top: 40px;
+            font-size: 18px;
+            color: #C65D47;
+        }
+        .section-divider {
+            text-align: center;
+            margin: 30px 0 20px;
+            padding: 15px;
+            background: #FFFFFF;
+            border-radius: 60px;
+            border: 1px solid #E8E0D5;
+        }
+        .section-divider h2 {
+            color: #2B4F5C;
+            font-size: 28px;
+        }
+        .footer-note {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #8B8B8B;
+            font-size: 13px;
+            border-top: 1px solid #E8E0D5;
+        }
+        @media (max-width: 768px) {
+            .slide {
+                padding: 20px;
+            }
+            .meme-title {
+                font-size: 26px;
+            }
+            .title-slide h1 {
+                font-size: 32px;
+            }
+        }
+        @media print {
+            .slide {
+                break-inside: avoid;
+                page-break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ccc;
+            }
+            body {
+                background: white;
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="presentation">
+
+<!-- ТИТУЛЬНЫЙ СЛАЙД -->
+<div class="slide title-slide">
+    <h1>📖 Decoding Memes</h1>
+    <p>A Guide to Modern English<br>Лингвокультурный глоссарий интернет-мемов</p>
+    <div class="author">
+        <strong>Сергеева София</strong><br>
+        10А класс, школа № 547<br>
+        2026
+    </div>
+</div>
+
+<!-- ВВЕДЕНИЕ -->
+<div class="slide">
+    <div class="meme-title">🔍 Как пользоваться глоссарием</div>
+    <div class="detail-text">
+        <p>Этот глоссарий поможет вам понимать скрытые смыслы, юмор и культурные отсылки в англоязычных интернет-мемах.</p>
+        <br>
+        <p><strong>Каждая карточка мема содержит:</strong></p>
+        <ul>
+            <li>📝 <strong>Текст мема</strong> — оригинальная фраза или подпись</li>
+            <li>🔤 <strong>Языковой разбор</strong> — перевод, сленг, аббревиатуры, грамматика</li>
+            <li>🌍 <strong>Культурный контекст</strong> — происхождение, значение, история</li>
+            <li>💬 <strong>Примеры использования</strong> — когда и как использовать мем</li>
+        </ul>
+        <br>
+        <p>🎯 <strong>Совет:</strong> Используйте глоссарий как справочник. Встретили непонятный мем — найдите его здесь.</p>
+    </div>
+</div>
+
+<!-- РАЗДЕЛ 1: МЕНТАЛЬНОЕ ЗДОРОВЬЕ (мемы 1-7) -->
+<div class="section-divider">
+    <h2>🧠 Раздел 1. Ментальное здоровье и эмоции</h2>
+</div>
+
+<!-- 1. This is fine -->
+<div class="slide">
+    <div class="meme-title">🐶 1. This is fine</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/2kbnqp.jpg" alt="This is fine" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [собака в горящей комнате]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "This is fine"</div>
+            <div class="detail-block">
+                <div class="detail-title">🔤 Языковой разбор</div>
+                <div class="detail-text"><ul><li>Перевод: «Всё в порядке»</li><li>Ирония: fine = катастрофически плохо, но делаю вид</li></ul></div>
+            </div>
+            <div class="detail-block">
+                <div class="detail-title">🌍 Культурный контекст</div>
+                <div class="detail-text"><ul><li>Комикс KC Green (2013)</li><li>Отрицание очевидных проблем</li><li>Пик популярности: 2016-2017, 2020</li></ul></div>
+            </div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• Экзамен завтра, а я ничего не учил. This is fine<br>• Вся работа горит, но я пью кофе. This is fine</div></div>
+</div>
+
+<!-- 2. I'm fine -->
+<div class="slide">
+    <div class="meme-title">😐 2. I'm fine</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/67b2p2.jpg" alt="I'm fine" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [I\'m fine]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "I'm fine. Everything is fine."</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Я в порядке. Всё в порядке»</li><li>Повторение = неубедительность</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Ироничный ответ, когда всё плохо</li><li>Часто используется с улыбкой и слезами</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• Друг: «Как дела?» — «I'm fine» (а сам в стрессе)<br>• «Когда родители спрашивают про оценки, а у тебя двойка»</div></div>
+</div>
+
+<!-- 3. Burnout -->
+<div class="slide">
+    <div class="meme-title">🔥 3. Burnout</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/6pn0x8.jpg" alt="Burnout" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [burnout]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "I'm not lazy. I'm just in my burnout era."</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Burnout — выгорание</li><li>«my ... era» — TikTok-шаблон</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>TikTok/Twitter (2022-2024)</li><li>Высмеивание культуры переработок</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Не сделал уроки — это burnout era»<br>• «Сплю 12 часов? Burnout era»</div></div>
+</div>
+
+<!-- 4. Crying Wojak -->
+<div class="slide">
+    <div class="meme-title">😭 4. Crying Wojak</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/3k48dc.jpg" alt="Crying Wojak" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Crying Wojak]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "I'm in this photo and I don't like it"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Я на этом фото, и мне это не нравится»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>4chan, 2010</li><li>Узнавание себя в нелестной ситуации</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Мем про студента перед сессией — I'm in this photo»<br>• «Видели меня вчера? Не надо было фоткать»</div></div>
+</div>
+
+<!-- 5. This is gonna hurt -->
+<div class="slide">
+    <div class="meme-title">😌 5. This is gonna hurt</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/41t7k1.jpg" alt="This is gonna hurt" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [This is gonna hurt]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "This is gonna hurt"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Это будет больно»</li><li>Gonna = going to (разговорное)</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Осознание неизбежной неприятности</li><li>Принятие плохих последствий</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Сейчас мама увидит мои оценки. This is gonna hurt»<br>• «Перед экзаменом, который не учил»</div></div>
+</div>
+
+<!-- 6. Me after -->
+<div class="slide">
+    <div class="meme-title">🛌 6. Me after...</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/2k7vqn.jpg" alt="Me after" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Me after]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Me after [действие]"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Я после...»</li><li>Короткий шаблон для описания состояния</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Противопоставление «до» и «после»</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Me after 5 hours of sleep» (человек-зомби)<br>• «Me after Monday»</div></div>
+</div>
+
+<!-- 7. Expectation vs Reality -->
+<div class="slide">
+    <div class="meme-title">📉 7. Expectation vs Reality</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/3lm2f7.jpg" alt="Expectation vs Reality" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Expectation vs Reality]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Expectation vs Reality"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Ожидание vs Реальность»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Разрыв между идеалом и реальностью</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Expectation: высплюсь / Reality: листаю TikTok до 3 ночи»<br>• «Планы на выходные vs итог»</div></div>
+</div>
+
+<!-- РАЗДЕЛ 2: ПОП-КУЛЬТУРА (мемы 8-15) -->
+<div class="section-divider">
+    <h2>🎬 Раздел 2. Поп-культура и кино</h2>
+</div>
+
+<!-- 8. Drake hotline -->
+<div class="slide">
+    <div class="meme-title">🎤 8. Drake hotline</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/30b1gx.jpg" alt="Drake hotline" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Drake hotline]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 [плохой вариант] / [хороший вариант]</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Формат противопоставления</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Клип Drake «Hotline Bling» (2015)</li><li>Слева — отталкивание, справа — одобрение</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• Понедельник vs Пятница<br>• Здоровая еда vs Фастфуд</div></div>
+</div>
+
+<!-- 9. Barbenheimer -->
+<div class="slide">
+    <div class="meme-title">💖 9. Barbenheimer</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/846p6k.jpg" alt="Barbenheimer" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Barbenheimer]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Barbenheimer"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Портманто: Barbie + Oppenheimer</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Июль 2023, выход двух фильмов</li><li>Розовая Барби + мрачный Оппенгеймер</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Сегодня смотрю Barbenheimer: сначала розовый, потом ядерный»<br>• Фан-арты с объединением</div></div>
+</div>
+
+<!-- 10. Wednesday dance -->
+<div class="slide">
+    <div class="meme-title">🕷️ 10. Wednesday dance</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/73s0oy.jpg" alt="Wednesday dance" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Wednesday dance]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Goofy ahh dance"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Goofy ahh = очень глупый/нелепый</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Сериал «Уэнсдей» (2022), танец Дженны Ортеги</li><li>Вирусный тренд в TikTok</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Я танцую как Уэнсдей на дискотеке»<br>• «Goofy ahh dance but she slayed»</div></div>
+</div>
+
+<!-- 11. Blinking guy -->
+<div class="slide">
+    <div class="meme-title">👀 11. Blinking guy</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/35b0c8.jpg" alt="Blinking guy" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Blinking guy]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Wait, what?"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Подожди, что?»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Сериал «Офис», Стив Карелл</li><li>Удивление, осознание, непонимание</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Контрольная завтра? Wait, what?»<br>• «Ты не знаешь этот мем?»</div></div>
+</div>
+
+<!-- 12. Leonardo DiCaprio walking -->
+<div class="slide">
+    <div class="meme-title">😎 12. Leonardo DiCaprio walking</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/1otk96.jpg" alt="Leo walking" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Leo walking]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "[что-то крутое] me:"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Жест самодовольства и крутости</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Кадр из фильма «Однажды в Голливуде» (2019)</li><li>Уверенная походка, сигарета</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Закрыл сессию на пятёрки, me walking»<br>• «Получил похвалу от учителя»</div></div>
+</div>
+
+<!-- 13. Confused Mr. Krabs -->
+<div class="slide">
+    <div class="meme-title">🤨 13. Confused Mr. Krabs</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/2kbnqp.jpg" alt="Confused Mr. Krabs" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Confused Mr. Krabs]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Me when [неожиданность]"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Выражение замешательства</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Губка Боб, мистер Крабс</li><li>Реакция на странную информацию</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Me when учитель говорит: будет тест»<br>• «Когда друг говорит, что не любит пиццу»</div></div>
+</div>
+
+<!-- 14. Angry Cat -->
+<div class="slide">
+    <div class="meme-title">😡 14. Angry Cat</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/1iuzs9.jpg" alt="Angry Cat" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Angry Cat]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "I'm not angry, just disappointed"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Я не злюсь, я просто разочарован»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Злой кот (Grumpy Cat)</li><li>Разочарование хуже злости</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Родители: мы не злимся, мы разочарованы»<br>• «Учитель смотрит на двойку»</div></div>
+</div>
+
+<!-- 15. James Franco First Time -->
+<div class="slide">
+    <div class="meme-title">🎬 15. James Franco First Time?</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/2kbnqp.jpg" alt="First time?" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [First time?]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "First time?"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «В первый раз?»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Фильм «The Disaster Artist»</li><li>Снисходительная реакция на чужую проблему</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «У меня дедлайн через час — First time?»<br>• «Я не выспался — First time?»</div></div>
+</div>
+
+<!-- РАЗДЕЛ 3: ПОЛИТИКА И САТИРА (мемы 16-20) -->
+<div class="section-divider">
+    <h2>🗳️ Раздел 3. Политика и социальная сатира</h2>
+</div>
+
+<!-- 16. Let's go Brandon -->
+<div class="slide">
+    <div class="meme-title">🇺🇸 16. Let's go Brandon</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/5rkx5p.jpg" alt="Let's go Brandon" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Let\'s go Brandon]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Let's go Brandon"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Вперёд, Брэндон»</li><li>Эвфемизм критики</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Октябрь 2021, гонка NASCAR</li><li>Закодированная критика президента Байдена</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• Политические митинги<br>• На футболках, баннерах</div></div>
+</div>
+
+<!-- 17. Karen -->
+<div class="slide">
+    <div class="meme-title">👩 17. Karen</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/3si6p9.jpg" alt="Karen" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Karen]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "I want to speak to the manager"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Я хочу поговорить с менеджером»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Скандальная, требовательная женщина</li><li>Короткая стрижка, вызов полиции</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «В магазине Karen устроила скандал из-за скидки»<br>• «Don't be a Karen»</div></div>
+</div>
+
+<!-- 18. This is fine (политическая версия) -->
+<div class="slide">
+    <div class="meme-title">🤷 18. This is fine (политическая версия)</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/2kbnqp.jpg" alt="Political fine" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [политическая версия]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "This is fine" (с газетой)</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Та же структура, новый контекст</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Игнорирование новостей о кризисе</li><li>«Всё хорошо» + горящий мир</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Читаю новости о войне, пью кофе. This is fine»</div></div>
+</div>
+
+<!-- 19. Nobody -->
+<div class="slide">
+    <div class="meme-title">📰 19. Nobody:</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/41t7k1.jpg" alt="Nobody:" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Nobody:]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Nobody: / Absolutely nobody: / [персонаж]: [фраза]"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Nobody = «Никто не просил»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Высмеивание неуместных комментариев</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Nobody: / Me: а вот я считаю, что...»<br>• «Nobody asked but I'll tell you anyway»</div></div>
+</div>
+
+<!-- 20. Distracted boyfriend (политика) -->
+<div class="slide">
+    <div class="meme-title">🏛️ 20. Distracted boyfriend (политика)</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/44r0g5.jpg" alt="Political distracted" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [политическая версия]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 [обещания] vs [реальность]</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Критика через сравнение</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Обещания политиков vs реальные действия</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Предвыборные обещания vs что сделали»</div></div>
+</div>
+
+<!-- РАЗДЕЛ 4: ПОВСЕДНЕВНОСТЬ (мемы 21-28) -->
+<div class="section-divider">
+    <h2>☕ Раздел 4. Повседневность и бытовой юмор</h2>
+</div>
+
+<!-- 21. Adulting is hard -->
+<div class="slide">
+    <div class="meme-title">😩 21. Adulting is hard</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/2k7vqn.jpg" alt="Adulting" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [adulting]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Adulting is hard / I don't want to adult today"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Adulting — глагол от adult</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Жалобы на взрослые обязанности</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Заплатил налоги, помыл посуду. Adulting is hard»<br>• «Сегодня не хочу быть взрослым»</div></div>
+</div>
+
+<!-- 22. Me vs my responsibilities -->
+<div class="slide">
+    <div class="meme-title">⚔️ 22. Me vs my responsibilities</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/44r0g5.jpg" alt="Me vs responsibilities" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [me vs responsibilities]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Me vs my responsibilities"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>vs = versus</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Борьба лени и обязанностей</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Я: лежу на диване / Мои обязанности: зовут учиться»<br>• «Хочу спать vs надо делать проект»</div></div>
+</div>
+
+<!-- 23. Woman yelling at cat -->
+<div class="slide">
+    <div class="meme-title">🐱 23. Woman yelling at cat</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/3lm2f7.jpg" alt="Woman yelling at cat" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [woman yelling]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 [крик] / [кот: I should buy a boat?]</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Конфликт эмоций и безразличия</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Скриншот из реалити-шоу + фото кота</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• Учитель: «Почему не сделал уроки?» / Ученик: «I don't know»<br>• Мама кричит про уборку / Ребёнок играет в телефон</div></div>
+</div>
+
+<!-- 24. Distracted boyfriend -->
+<div class="slide">
+    <div class="meme-title">🚶 24. Distracted boyfriend</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/30b1gx.jpg" alt="Distracted boyfriend" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [distracted boyfriend]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 [то, что должно] / [то, что выбирают]</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Отвлечённый парень</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Стоковое фото (2015)</li><li>Универсальное сравнение</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• Должен учить билеты / Но листаю TikTok<br>• Здоровая еда / Фастфуд</div></div>
+</div>
+
+<!-- 25. Two buttons -->
+<div class="slide">
+    <div class="meme-title">🔘 25. Two buttons</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/1otk96.jpg" alt="Two buttons" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [two buttons]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 [кнопка 1] / [кнопка 2] / [рука колеблется]</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Выбор между двумя плохими вариантами</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Комикс (2016)</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Сделать уроки» vs «Пойти гулять» (нажимает «поспать»)<br>• «Сказать правду» vs «Соврать»</div></div>
+</div>
+
+<!-- 26. Change my mind -->
+<div class="slide">
+    <div class="meme-title">🧠 26. Change my mind</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/3si6p9.jpg" alt="Change my mind" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [change my mind]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "[Утверждение]. Change my mind."</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Переубеди меня»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Стивен Кроу с плакатом (2018)</li><li>Уверенность в своём мнении</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Пицца с ананасом — вкусно. Change my mind.»<br>• «Лето лучше зимы. Change my mind.»</div></div>
+</div>
+
+<!-- 27. Mr. Incredible becoming uncanny -->
+<div class="slide">
+    <div class="meme-title">💪 27. Mr. Incredible becoming uncanny</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/6pn0x8.jpg" alt="Mr. Incredible" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Mr. Incredible]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 [факт 1] → [факт 2] → [факт 3] (чем страшнее — тем страшнее лицо)</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Uncanny — жутковатый</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>«Суперсемейка» (2004), тренд 2021</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «В холодильнике нет еды» → лёгкая тревога<br>• «Холодильник пуст после зарплаты» → ужас</div></div>
+</div>
+
+<!-- 28. They don't know -->
+<div class="slide">
+    <div class="meme-title">🤫 28. They don't know</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/41t7k1.jpg" alt="They don't know" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [they don\'t know]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "They don't know that [секрет]"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Они не знают, что...»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Twitter/Reddit (2018-2019)</li><li>Наличие секрета от окружающих</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «They don't know that I didn't study for the exam»<br>• «They don't know I'm a sigma male»</div></div>
+</div>
+
+<!-- РАЗДЕЛ 5: ИНТЕРНЕТ-СУБКУЛЬТУРЫ (мемы 29-35) -->
+<div class="section-divider">
+    <h2>🎭 Раздел 5. Интернет-субкультуры</h2>
+</div>
+
+<!-- 29. NPC Wojak -->
+<div class="slide">
+    <div class="meme-title">🎮 29. NPC Wojak</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/3k48dc.jpg" alt="NPC Wojak" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [NPC Wojak]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "I need to do my tasks / I will scroll Twitter instead"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>NPC = Non-Player Character</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>4chan (2010-2011)</li><li>Высмеивание бездумного поведения</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Ты споришь с NPC — бесполезно»<br>• «Надо учить билеты, но я листаю мемы»</div></div>
+</div>
+
+<!-- 30. Zoomer vs Boomer -->
+<div class="slide">
+    <div class="meme-title">👴 30. Zoomer vs Boomer</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/3v2z3b.jpg" alt="Zoomer vs Boomer" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [Zoomer vs Boomer]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "OK Boomer / OK Zoomer"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Zoomer = Gen Z, Boomer = Baby Boomer</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>2019, TikTok/Twitter</li><li>Межпоколенческие споры</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «В моё время было лучше!» — «OK Boomer»<br>• «Вы ничего не понимаете» — «OK Zoomer»</div></div>
+</div>
+
+<!-- 31. No bitches -->
+<div class="slide">
+    <div class="meme-title">🐶 31. No bitches</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/2kbnqp.jpg" alt="No bitches" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [no bitches]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "No bitches?"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Bitches — сленг «девушки» (грубовато, но в мемах — самоирония)</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Wojak-культура (2020-2021)</li><li>Самоирония над отсутствием отношений</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Чем занимаюсь в пятницу вечером? No bitches. Sleeping.»</div></div>
+</div>
+
+<!-- 32. Ain't nobody got time for that -->
+<div class="slide">
+    <div class="meme-title">⏰ 32. Ain't nobody got time for that</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/1otk96.jpg" alt="Ain't nobody got time" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [ain\'t nobody got time]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Ain't nobody got time for that"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Двойное отрицание для усиления</li><li>Перевод: «Ни у кого нет времени на это»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Интервью (2012), ремикс</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Писать сочинение на 10 страниц? Ain't nobody got time for that»</div></div>
+</div>
+
+<!-- 33. Butterfly effect -->
+<div class="slide">
+    <div class="meme-title">🦋 33. Butterfly effect</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/2k7vqn.jpg" alt="Butterfly effect" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [butterfly effect]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 [маленькое действие] → [большое последствие]</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Термин из теории хаоса</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Преувеличение последствий маленького действия</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Поел пиццу на ночь» → «Проснулся с прыщом в день фотосессии»</div></div>
+</div>
+
+<!-- 34. It's not much but it's honest work -->
+<div class="slide">
+    <div class="meme-title">🌾 34. It's not much but it's honest work</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/3si6p9.jpg" alt="Honest work" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [honest work]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "It's not much, but it's honest work"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Перевод: «Это немного, но это честная работа»</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Комикс (2018)</li><li>Гордость за скромный результат</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• «Сделал домашку за 5 минут. It's not much, but it's honest work»</div></div>
+</div>
+
+<!-- 35. Bonk -->
+<div class="slide">
+    <div class="meme-title">🔨 35. Bonk</div>
+    <div class="meme-grid">
+        <div class="meme-image"><img src="https://i.imgflip.com/41t7k1.jpg" alt="Bonk" onerror="this.style.backgroundColor='#E8E0D5'; this.innerHTML='🖼️ [bonk]'"></div>
+        <div class="meme-details">
+            <div class="meme-text-quote">📝 "Bonk! Go to horny jail"</div>
+            <div class="detail-block"><div class="detail-title">🔤 Языковой разбор</div><div class="detail-text"><ul><li>Bonk — звук удара</li><li>Horny — возбуждённый/озабоченный (в шутливом контексте)</li></ul></div></div>
+            <div class="detail-block"><div class="detail-title">🌍 Культурный контекст</div><div class="detail-text"><ul><li>Twitch (2020)</li><li>Шутливое наказание за откровенный флирт</li></ul></div></div>
+        </div>
+    </div>
+    <div class="examples-block"><div class="examples-title">💬 Примеры использования</div><div class="detail-text">• [кто-то написал флирт в чате] → «Bonk! Go to horny jail»<br>• Собака в костюме охранника — частый визуал</div></div>
+</div>
+
+<!-- ПРИЛОЖЕНИЕ: СЛЕНГ -->
+<div class="slide">
+    <div class="meme-title">📚 Приложение. Сленг и аббревиатуры (шпаргалка)</div>
+    <div class="detail-text">
+        <table style="width:100%; border-collapse: collapse; margin-top:20px;">
+            <tr style="background:#F5F0E6;"><th style="padding:12px; text-align:left;">Слово</th><th style="padding:12px; text-align:left;">Значение</th></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">LOL</td><td style="padding:10px;">Laughing Out Loud (громко смеюсь)</td></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">IMO</td><td style="padding:10px;">In My Opinion (по моему мнению)</td></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">TFW</td><td style="padding:10px;">That Feeling When (то чувство, когда)</td></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">IRL</td><td style="padding:10px;">In Real Life (в реальной жизни)</td></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">FR</td><td style="padding:10px;">For Real (реально, серьёзно)</td></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">No cap</td><td style="padding:10px;">Без обмана, честно</td></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">Rizz</td><td style="padding:10px;">Харизма, умение флиртовать</td></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">Cringe</td><td style="padding:10px;">Испанский стыд, неловко</td></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">Based</td><td style="padding:10px;">Правильный, достойный уважения</td></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">Slay</td><td style="padding:10px;">Шикарно, справляться блестяще</td></tr>
+            <tr style="border-bottom:1px solid #E8E0D5;"><td style="padding:10px;">Adulting</td><td style="padding:10px;">Взрослые обязанности</td></tr>
+        </table>
+    </div>
+</div>
+
+<!-- ЗАКЛЮЧЕНИЕ -->
+<div class="slide">
+    <div class="meme-title">✅ Заключение</div>
+    <div class="detail-text">
+        <p><strong>Данный глоссарий — первый шаг к пониманию языка современной интернет-культуры.</strong></p>
+        <br>
+        <p><strong>Что вы теперь умеете:</strong></p>
+        <ul>
+            <li>✅ Понимать скрытые смыслы мемов</li>
+            <li>✅ Разбирать сленг и аббревиатуры</li>
+            <li>✅ Узнавать культурные отсылки</li>
+            <li>✅ Использовать мемы в речи к месту</li>
+        </ul>
+        <br>
+        <p><strong>Помните:</strong> мемы — это не просто смешные картинки. Это зеркало общества, его страхов, ценностей и юмора. Чем лучше вы понимаете мемы, тем глубже вы понимаете культуру.</p>
+        <br>
+        <p style="text-align:center; font-size:24px; margin-top:20px;">🗿 Keep memeing!</p>
+    </div>
+</div>
+
+<!-- БИБЛИОГРАФИЯ -->
+<div class="slide">
+    <div class="meme-title">📖 Библиография</div>
+    <div class="detail-text">
+        <p>1. Докинз, Р. Москва, АСТ : CORPUS, 2023, 512 с.</p>
+        <p>2. Шифман, Л. Москва, Альпина Паблишер, 2022, 312 с.</p>
+        <p>3. Милнер, Р., Берджесс, Э. Санкт-Петербург, Питер, 2021, 256 с.</p>
+        <p>4. Know Your Meme. Режим доступа: https://knowyourmeme.com</p>
+        <p>5. Urban Dictionary. Режим доступа: https://www.urbandictionary.com</p>
+        <p>6. Reddit. Режим доступа: https://www.reddit.com</p>
+        <br>
+        <p><strong>Изображения мемов:</strong> Know Your Meme, Imgflip, Reddit (март 2026)</p>
+    </div>
+</div>
+
+<!-- БЛАГОДАРНОСТЬ -->
+<div class="slide title-slide" style="background: linear-gradient(135deg, #FFFFFF 0%, #F5F0E6 100%);">
+    <h1>🙏 Спасибо за внимание!</h1>
+    <p>Вопросы? Предложения? Хотите добавить мем в глоссарий?</p>
+    <div class="author">
+        <strong>Сергеева София</strong><br>
+        10А класс, школа № 547<br>
+        Проект: «Язык интернет-мемов как отражение современной англоязычной культуры»<br>
+        2026
+    </div>
+</div>
+
+<div class="footer-note">
+    Decoding Memes: A Guide to Modern English — полный глоссарий из 35 мемов © 2026<br>
+    Сергеева София, 10А, школа № 547
+</div>
+
+</div>
+</body>
+</html>
